@@ -52,4 +52,15 @@ Please help me to model this problem to input to rnnlib.
 ## 4. [Regarding top 5 % choice to test data with using rnnlib](https://sourceforge.net/p/rnnl/discussion/1183965/thread/2f18872b/#8ecb)
 **Q:** Please help me finding how to configure rnn to test the data using top 5% choice. it defaults gives results with top 1% i think.
 
-**A:** Do you consider top-1 and top-5 result? 
+**A:** Do you consider top-1 and top-5 results? In case of sequence classification task, RNNLIB only output top-1 result as default. To get all probabilities, you could use `--verbose True`
+
+## 5. [Generate posterior probabilities](https://sourceforge.net/p/rnnl/discussion/1183965/thread/7c97cfc3/#56a8)
+**Q:** How do we generate posterior probabilities of given features from the given 'save' files?
+
+**A:** TBA
+
+## 6. [Help with installation (clang)]()
+**Q:** I'm trying to get things going with rnnlib and I'm having a hard time; I've installed all the dependencies successfully, but I'm running into several compiling errors with rnnlib, while compiling with clang on Mac OSX 10.10. Some of them are just a matter of moving parts of code above or below; but I don't seem to be able to solve all troubles. I've come across a few posts giving some instruction on how to patch things up for gcc, but nothing about clang.
+Is there any clang-ready rnnlib release? Does anybody has a hint to point me in the right direction?
+
+**A:** 
